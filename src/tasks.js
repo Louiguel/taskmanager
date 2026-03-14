@@ -1,9 +1,9 @@
-fonction add Task(task){
+fonction addTask(task){
   console.log("Task added:", task);
 }
 
 add Task("Learn Git");
 
-function delete Task(task){
+function deleteTask(task){
   console.log("Task deleted:", task);
 }
